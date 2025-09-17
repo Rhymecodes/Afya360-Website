@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mental Health</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #fff; color: #333; }
+    header { background: #8B0000; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { color: #fff; }
+    nav a { color: #fff; margin-left: 1rem; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 2rem; max-width: 1100px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 1.5rem; color: #8B0000; }
+    .downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+    .download-card { background: #fff; border: 1px solid #ddd; padding: 1rem; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); text-align: center; }
+    .download-card h3 { color: #8B0000; margin-bottom: 0.5rem; }
+    .download-card a { display: inline-block; margin-top: 0.5rem; background: #8B0000; color: #fff; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none; font-weight: bold; }
+    .download-card a:hover { opacity: 0.9; }
+    footer { background: #8B0000; color: #fff; text-align: center; padding: 1rem; margin-top: 2rem; }
+    .mental-health-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: #fdf4f4;
+}
+
+.mental-health-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #8B0000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mental-health-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.mental-health-card h2 {
+  font-size: 2rem;
+  color: #8B0000;
+  margin-bottom: 0.5rem;
+}
+
+.mental-health-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.mental-health-card p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.mental-health-card ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.mental-health-card ul li {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #8B0000;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #a00000;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1 data-key="siteName">Afya360</h1>
+    <nav>
+      <a href="index.html" data-key="home">Home</a>
+      <a href="about.html" data-key="about">About Us</a>
+      <a href="health.html" data-key="health">Health</a>
+      <a href="mental-health.html" data-key="mental">Mental Health</a>
+      <a href="empowerment.html" data-key="empowerment">Empowerment</a>
+      <a href="counselling.html" data-key="counselling">Counselling</a>
+      <a href="community.html" data-key="community">Community</a>
+      <a href="contact.html" data-key="contact">Contact Us</a>
+    </nav>
+    <select onchange="changeLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="sw">Kiswahili</option>
+      <option value="luo">Luo</option>
+      <option value="kisii">Kisii</option>
+      <option value="kamba">Kamba</option>
+      <option value="luhya">Luhya</option>
+      <option value="kalenjin">Kalenjin</option>
+      <option value="kikuyu">Kikuyu</option>
+    </select>
+  </header>
+  <main>
+    <!-- Mental Health Card -->
+<section class="mental-health-section">
+  <div class="mental-health-card">
+    <h2>Mental Health Resources</h2>
+    <h3>Prioritizing Mental Wellness</h3>
+    <p>
+      Mental health is just as important as physical health, especially for people living 
+      with HIV and other chronic conditions. Mental wellness affects how we think, feel, 
+      and behave in daily life, influencing relationships, decision-making, and overall health. 
+      Stigma, discrimination, and the emotional impact of diagnosis can often lead to depression, 
+      anxiety, or feelings of isolation. 
+    </p>
+    <p>
+      At Afya360, we believe mental health care should be accessible to all. Our platform provides 
+      tools, counselling services, and educational resources to help individuals build resilience 
+      and lead empowered, fulfilling lives.
+    </p>
+    <p>
+      Key ways to improve mental well-being:
+    </p>
+    <ul>
+      <li><strong>Seek Professional Help:</strong> Access counselling and therapy services to cope with emotional challenges.</li>
+      <li><strong>Stay Connected:</strong> Build a supportive network of family, friends, and community groups.</li>
+      <li><strong>Practice Self-Care:</strong> Rest, exercise, meditate, and engage in activities you enjoy.</li>
+      <li><strong>Fight Stigma:</strong> Get accurate information and share it to create an inclusive community.</li>
+      <li><strong>Mind-Body Connection:</strong> Healthy eating, stress management, and mindfulness improve mental health.</li>
+    </ul>
+    <p>
+      Afya360 offers **anonymous counselling**, **mental health articles**, and 
+      **community support spaces** to ensure that you never have to face mental health 
+      struggles alone.
+    </p>
+    <a href="downloads/mental_health_resources.pdf" class="download-btn" download>📥 Download Mental Health Guide</a>
+  </div>
+</section>
+
+
+    <h2>Educational Downloads</h2>
+    <div class="downloads">
+      <div class="download-card"><h3>Managing Stress</h3><p>Tips for stress relief.</p><a href="Documents/How to manage and reduce stress.pdf" download>Download</a></div>
+      <div class="download-card"><h3>Mental Health in HIV Care</h3><p>Emotional health after diagnosis.</p><a href="Documents/Mental Health in HIV Care.pdf" download>Download</a></div>
+      <div class="download-card"><h3>Self-Care Routines</h3><p>Daily habits for wellness.</p><a href="Documents/Self-Care Routines.pdf" download>Download</a></div>
+      <div class="download-card"><h3>Community Support</h3><p>Peer counseling resources.</p><a href="Documents/Community Support.pdf" download>Download</a></div>
+    </div>
+  </main>
+
+  <footer><p>&copy; 2025 Afya360 | Health. Strength. Opportunity.</p></footer>
+  </script>
+  <!-- Language Translation Script -->
+   <script>
+async function changeLanguage(lang) {
+  try {
+    const response = await fetch(`lang/${lang}.json`);
+    if (!response.ok) throw new Error(`Cannot load language file: ${lang}`);
+    const translations = await response.json();
+
+    document.querySelectorAll("[data-key]").forEach(el => {
+      const key = el.getAttribute("data-key");
+      if (translations[key]) el.textContent = translations[key];
+    });
+  } catch (err) {
+    console.error("Translation error:", err);
+  }
+}
+
+// Default language
+changeLanguage("en");
+
+// Dropdown change event
+document.getElementById("language-select")?.addEventListener("change", e => {
+  changeLanguage(e.target.value);
+});
+</script>
+</body>
+</html>

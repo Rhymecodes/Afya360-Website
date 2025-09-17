@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health & SRHR</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #fff; color: #333; }
+    header { background: #8B0000; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { color: #fff; }
+    nav a { color: #fff; margin-left: 1rem; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 2rem; max-width: 1100px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 1.5rem; color: #8B0000; }
+    .downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+    .download-card { background: #fff; border: 1px solid #ddd; padding: 1rem; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); text-align: center; }
+    .download-card h3 { color: #8B0000; margin-bottom: 0.5rem; }
+    .download-card a { display: inline-block; margin-top: 0.5rem; background: #8B0000; color: #fff; padding: 0.5rem 1rem; border-radius: 5px; text-decoration: none; font-weight: bold; }
+    .download-card a:hover { opacity: 0.9; }
+    footer { background: #8B0000; color: #fff; text-align: center; padding: 1rem; margin-top: 2rem; }
+    .srhr-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: #f9f9f9;
+}
+
+.srhr-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #8B0000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.srhr-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.srhr-card h3 {
+  font-size: 1.8rem;
+  color: #8B0000;
+  margin-bottom: 1rem;
+}
+
+.srhr-card p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.srhr-card ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.srhr-card ul li {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+.nutrition-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: #fff5f5;
+}
+
+.nutrition-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #8B0000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nutrition-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.nutrition-card h3 {
+  font-size: 1.8rem;
+  color: #8B0000;
+  margin-bottom: 1rem;
+}
+
+.nutrition-card p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.nutrition-card ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.nutrition-card ul li {
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #8B0000;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #a00000;
+}
+
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1 data-key="siteName">Afya360</h1>
+    <nav>
+      <a href="index.html" data-key="home">Home</a>
+      <a href="about.html" data-key="about">About Us</a>
+      <a href="health.html" data-key="health">Health</a>
+      <a href="mental-health.html" data-key="mental">Mental Health</a>
+      <a href="empowerment.html" data-key="empowerment">Empowerment</a>
+      <a href="counselling.html" data-key="counselling">Counselling</a>
+      <a href="community.html" data-key="community">Community</a>
+      <a href="contact.html" data-key="contact">Contact Us</a>
+    </nav>
+    <select onchange="changeLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="sw">Kiswahili</option>
+      <option value="luo">Luo</option>
+      <option value="kisii">Kisii</option>
+      <option value="kamba">Kamba</option>
+      <option value="luhya">Luhya</option>
+      <option value="kalenjin">Kalenjin</option>
+      <option value="kikuyu">Kikuyu</option>
+    </select>
+  </header>
+
+  <main>
+    <h2>Health & SRHR Resources</h2>
+    <!-- Health & SRHR Card -->
+<section class="srhr-section">
+  <div class="srhr-card">
+    <h3>Understanding Health & Sexual Reproductive Health Rights</h3>
+    <p>
+      Access to healthcare and Sexual Reproductive Health Rights (SRHR) is fundamental to building 
+      healthy, empowered communities. SRHR ensures that every person has the right to make informed 
+      decisions about their health, sexuality, and relationships, regardless of gender, location, or 
+      economic status.
+    </p>
+    <p>
+      This includes access to **HIV treatment and care**, **family planning options**, 
+      **maternal health services**, and **accurate health information**. By promoting SRHR, 
+      we create safer communities where individuals are equipped with the knowledge and resources 
+      to make informed choices about their bodies and futures.
+    </p>
+    <p>
+      Afya360 is committed to breaking barriers to healthcare access. Through this platform, 
+      individuals can find guidance on:
+    </p>
+    <ul>
+      <li>HIV testing, treatment, and prevention services</li>
+      <li>Comprehensive family planning and safe motherhood initiatives</li>
+      <li>Education on menstrual health and hygiene management</li>
+      <li>Sexual health education to prevent sexually transmitted infections (STIs)</li>
+      <li>Access to counselling, helplines, and confidential support</li>
+    </ul>
+    <p>
+      By providing a safe space for these conversations, Afya360 aims to eliminate stigma and empower 
+      individuals to take control of their health, leading to a healthier, informed, and inclusive society.
+    </p>
+  </div>
+</section>
+
+<!-- Nutrition for PLHIV Card -->
+<section class="nutrition-section">
+  <div class="nutrition-card">
+    <h3>Nutrition for People Living with HIV (PLHIV)</h3>
+    <p>
+      Good nutrition is essential for People Living with HIV (PLHIV) to strengthen their 
+      immune systems, manage symptoms, and improve overall well-being. Eating a balanced 
+      diet helps your body absorb medication better and fight infections more effectively.
+    </p>
+    <p>
+      Nutrition plays a vital role in keeping PLHIV healthy by:
+    </p>
+    <ul>
+      <li>Boosting immunity to reduce the risk of opportunistic infections</li>
+      <li>Helping the body tolerate and absorb HIV medication (ART)</li>
+      <li>Preventing malnutrition and weight loss</li>
+      <li>Supporting mental health and energy levels</li>
+      <li>Improving quality of life and life expectancy</li>
+    </ul>
+    <p>
+      A healthy diet for PLHIV should include:
+    </p>
+    <ul>
+      <li><strong>Proteins:</strong> Eggs, meat, fish, legumes, and nuts to repair body tissue</li>
+      <li><strong>Carbohydrates:</strong> Whole grains, rice, maize, and root vegetables for energy</li>
+      <li><strong>Fruits and Vegetables:</strong> Provide vitamins, minerals, and antioxidants</li>
+      <li><strong>Healthy Fats:</strong> Avocado, nuts, seeds, and vegetable oils for healthy weight</li>
+      <li><strong>Plenty of Water:</strong> Stay hydrated to support medication absorption</li>
+    </ul>
+    <p>
+      Afya360 provides easy-to-follow nutrition guides, recipes, and resources 
+      to help PLHIV maintain good health and thrive.
+    </p>
+    <a href="downloads/nutrition_for_plhiv.pdf" class="download-btn" download>📥 Download Nutrition Guide</a>
+  </div>
+</section>
+
+
+    <h2>Educational Downloads</h2>
+    <div class="downloads">
+      <div class="download-card"><h3>HIV Treatment & Care Plan</h3><p>Guide to ART management.</p><a href="Documents/Treatment and care.pdf" download>Download</a></div>
+      <div class="download-card"><h3>Contraceptive Choices</h3><p>Safe reproductive health options.</p><a href="downloads/family-planning.pdf" download>Download</a></div>
+      <div class="download-card"><h3>Nutrition for PLHIV</h3><p>Healthy eating for immunity.</p><a href="Documents/Nutrition.pdf" download>Download</a></div>
+      <div class="download-card"><h3>HIV Prevention</h3><p>PrEP, PEP, and safe practices.</p><a href="Documents/prevention.pdf" download>Download</a></div>
+      <div class="download-card"><h3>Sexual Health Myths</h3><p>Busting common myths.</p><a href="Documents/" download>Download</a></div>
+    </div>
+  </main>
+
+  <footer><p>&copy; 2025 Afya360 | Health. Strength. Opportunity.</p></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <!-- Language Translation Script -->
+   <script>
+async function changeLanguage(lang) {
+  try {
+    const response = await fetch(`lang/${lang}.json`);
+    if (!response.ok) throw new Error(`Cannot load language file: ${lang}`);
+    const translations = await response.json();
+
+    document.querySelectorAll("[data-key]").forEach(el => {
+      const key = el.getAttribute("data-key");
+      if (translations[key]) el.textContent = translations[key];
+    });
+  } catch (err) {
+    console.error("Translation error:", err);
+  }
+}
+
+// Default language
+changeLanguage("en");
+
+// Dropdown change event
+document.getElementById("language-select")?.addEventListener("change", e => {
+  changeLanguage(e.target.value);
+});
+</script>
+</body>
+</html>

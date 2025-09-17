@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Counselling - Afya360</title>
+  <style>
+    :root {
+      --primary: #8B0000; /* Dark red */
+      --primary-light: #A20000;
+      --muted: #6b6b6b;
+      --bg: #fff8f8;
+      --radius: 14px;
+    }
+    body {
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      background: var(--bg);
+      margin: 0;
+      color: #111;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: #8B0000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+    header h1 { color: #fff; }
+    nav a {
+      color: #fff;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    nav h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 1.5rem;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    nav ul li a:hover {
+      color: #FFD700;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+      margin-bottom: 1.5rem;
+    }
+    h1, h2 {
+      margin: 0.5rem 0;
+      color: var(--primary-light);
+    }
+    .eyebrow {
+      display: inline-block;
+      background: rgba(139, 0, 0, 0.08);
+      color: var(--primary);
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    ul {
+      margin: 1rem 0;
+      padding-left: 1.2rem;
+      color: var(--muted);
+    }
+    .btn {
+      background: var(--primary);
+      color: white;
+      padding: 0.6rem 1rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      margin-top: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      padding: 1rem;
+      font-size: 0.9rem;
+      background: #f4f4f4;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+  <h1 data-key="siteName">Afya360</h1>
+  <nav>
+    <a data-key="home" href="index.html">Home</a>
+    <a data-key="about" href="about.html">About Us</a>
+    <a data-key="health" href="health.html">Health</a>
+    <a data-key="mental" href="mental-health.html">Mental Health</a>
+    <a data-key="empowerment" href="empowerment.html">Empowerment</a>
+    <a data-key="counselling" href="counselling.html">Counselling</a>
+    <a data-key="community" href="community.html">Community</a>
+    <a data-key="contact" href="contact.html">Contact Us</a>
+  </nav>
+
+  <select id="language-select">
+    <option value="en">English</option>
+    <option value="sw">Kiswahili</option>
+    <option value="kikuyu">Kikuyu</option>
+    <option value="kisii">Kisii</option>
+    <option value="kamba">Kamba</option>
+    <option value="luhya">Luhya</option>
+    <option value="kalenjin">Kalenjin</option>
+    <option value="meru">Meru</option>
+    <option value="mijikenda">Mijikenda</option>
+    <option value="luo">Luo</option>
+  </select>
+</header>
+
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+    <section class="card">
+      <h1>Counselling & Mental Health Support</h1>
+      <p>
+        Counselling is an essential part of supporting the emotional well-being of people living with HIV (PLHIV). 
+        It offers a safe space to express emotions, manage stigma, and navigate challenges that may arise after diagnosis. 
+        By addressing mental health, counselling empowers PLHIV to stay consistent with treatment, build resilience, 
+        and lead fulfilling lives.
+      </p>
+      <p>
+        Professional counselling also provides practical strategies for stress management, decision-making, and 
+        relationship building. It fosters a support network that helps individuals feel seen, heard, and understood. 
+        Investing in mental health is a powerful step toward holistic well-being.
+      </p>
+      <ul>
+        <li>Confidential one-on-one counselling sessions</li>
+        <li>Group therapy and peer support meetings</li>
+        <li>Guidance on disclosure and relationship management</li>
+        <li>Stress and anxiety management techniques</li>
+        <li>Referrals to mental health specialists</li>
+      </ul>
+      <p>
+        At Afya360, we provide confidential counselling sessions with professional counsellors. 
+        Our services are designed to support your mental health and emotional well-being. 
+        Each session is offered at an affordable fee of <strong>Ksh 200 per hour</strong>.
+      </p>
+      <a href="booking.html" class="btn">Book a Counselling Session</a>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    Afya360 &copy; <span id="year"></span>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <!-- Language Translation Script -->
+   <script>
+async function changeLanguage(lang) {
+  try {
+    const response = await fetch(`lang/${lang}.json`);
+    if (!response.ok) throw new Error(`Cannot load language file: ${lang}`);
+    const translations = await response.json();
+
+    document.querySelectorAll("[data-key]").forEach(el => {
+      const key = el.getAttribute("data-key");
+      if (translations[key]) el.textContent = translations[key];
+    });
+  } catch (err) {
+    console.error("Translation error:", err);
+  }
+}
+
+// Default language
+changeLanguage("en");
+// Dropdown change event
+document.getElementById("language-select")?.addEventListener("change", e => {
+  changeLanguage(e.target.value);
+});
+</script>
+</body>
+</html>
+

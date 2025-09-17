@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="siteName">Afya360 - Health. Strength. Opportunity.</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #8B0000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 { color: #fff; }
+    nav a {
+      color: #fff;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    select {
+      padding: 0.3rem;
+      border: none;
+      border-radius: 4px;
+      margin-left: 1rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      transition: background-image 1s ease-in-out;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 2rem;
+      border-radius: 10px;
+    }
+    .hero-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero-content p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero-content button {
+      background: #fff;
+      color: #8B0000;
+      border: none;
+      padding: 1rem 2rem;
+      margin: 0.5rem;
+      font-size: 1rem;
+      cursor: pointer;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    .hero-content button:hover { opacity: 0.9; }
+
+    /* Sections */
+    section {
+      padding: 3rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .card {
+      border: 1px solid #ddd;
+      padding: 1.5rem;
+      border-radius: 8px;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .card h3 { color: #8B0000; margin-bottom: 0.5rem; }
+
+    /* Impact Section */
+    .impact {
+      background: #8B0000;
+      color: white;
+      padding: 3rem 1rem;
+      margin: 3rem 0;
+    }
+    .impact-stats {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .impact-stats div { font-size: 1.5rem; font-weight: bold; }
+
+    /* Footer */
+    footer {
+      background: #8B0000;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+    .services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 0;
+}
+
+.services .card {
+  display: block;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-top: 5px solid #8B0000;
+}
+
+.services .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  background: #fafafa;
+}
+
+.services h3 {
+  color: #8B0000;
+  margin-bottom: 0.8rem;
+}
+
+.services p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+}
+.about-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: #f9f9f9;
+}
+
+.about-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  max-width: 800px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-top: 6px solid #8B0000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.about-card h2 {
+  font-size: 2rem;
+  color: #8B0000;
+  margin-bottom: 1rem;
+}
+
+.about-card p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 1rem;
+}
+.btn {
+  background: #fff;
+  color: #8B0000;
+  padding: 0.7rem 1.5rem;
+  margin: 0.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn:hover {
+  background: #f1f1f1;
+}
+
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1 data-key="siteName">Afya360</h1>
+    <nav>
+      <a href="index.html" data-key="home">Home</a>
+      <a href="about.html" data-key="about">About Us</a>
+      <a href="health.html" data-key="health">Health</a>
+      <a href="mental-health.html" data-key="mental">Mental Health</a>
+      <a href="empowerment.html" data-key="empowerment">Empowerment</a>
+      <a href="counselling.html" data-key="counselling">Counselling</a>
+      <a href="community.html" data-key="community">Community</a>
+      <a href="contact.html" data-key="contact">Contact Us</a>
+    </nav>
+    <select onchange="changeLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="sw">Kiswahili</option>
+      <option value="luo">Luo</option>
+      <option value="kisii">Kisii</option>
+      <option value="kamba">Kamba</option>
+      <option value="luhya">Luhya</option>
+      <option value="kalenjin">Kalenjin</option>
+      <option value="kikuyu">Kikuyu</option>
+    </select>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h2 data-key="heroTitle">Health. Strength. Opportunity.</h2>
+    <p data-key="heroText">
+      Your 360° Health Companion. Dial 
+      <a href="https://www.figma.com/make/rhVSF0JofJwtpwo6y0Zddn/USSD-Code-Template?node-id=0-1&t=JQ0twr7wy8aepRe0-1" 
+         style="color:#8B0000; font-weight:bold; text-decoration:none;">
+        <strong>*627#</strong>
+      </a> 
+      to get started!
+    </p>
+    <a href="counselling.html" class="btn" data-key="getHelp">Get Help Now</a>
+    <a href="contact.html" class="btn" data-key="partner">Partner With Us</a>
+  </div>
+</div>
+
+  <!-- About Section -->
+<section class="about-section">
+  <div class="about-card">
+    <h2 data-key="welcome">Welcome to Afya360</h2>
+    <p data-key="intro">
+      Afya360 is your one-stop digital health platform designed to empower individuals, reduce stigma, 
+      and provide easy access to healthcare, mental health support, and counselling services. 
+      Whether you're connected online or offline, we're here for you. 
+    </p>
+    <p>
+      Our platform bridges the gap between healthcare providers and underserved communities, 
+      offering education, guidance, and support on topics like HIV, reproductive health, 
+      mental well-being, and economic empowerment. 
+    </p>
+    <p>
+      Afya360 goes beyond just information — we create safe spaces where individuals can 
+      access counselling, schedule appointments, and explore training opportunities, 
+      ensuring that care is accessible to everyone, everywhere. 
+    </p>
+  </div>
+</section>
+
+
+  <!-- Services Section -->
+<section>
+  <h2 data-key="servicesTitle">Our Key Services</h2>
+  <div class="services">
+    <a href="health.html" class="card">
+      <h3 data-key="service1Title">Health & SRHR</h3>
+      <p data-key="service1Text">Trusted resources on HIV care, testing, and reproductive health.</p>
+    </a>
+    <a href="mental.html" class="card">
+      <h3 data-key="service2Title">Mental Health</h3>
+      <p data-key="service2Text">Anonymous counselling, helplines, and mental wellness tips.</p>
+    </a>
+    <a href="empowerment.html" class="card">
+      <h3 data-key="service3Title">Economic Empowerment</h3>
+      <p data-key="service3Text">Training programs and job opportunities for thriving communities.</p>
+    </a>
+    <a href="counselling.html" class="card">
+      <h3 data-key="service4Title">Counselling</h3>
+      <p data-key="service4Text">1:1 support from trained counsellors to guide and support you.</p>
+    </a>
+  </div>
+</section>
+
+
+  <!-- Impact Section -->
+  <section class="impact">
+    <h2 data-key="impactTitle">Our Impact</h2>
+    <div class="impact-stats">
+      <div data-key="impact1">1000+ Users Helped</div>
+      <div data-key="impact2">500+ Counselling Sessions</div>
+      <div data-key="impact3">50+ Community Stories</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p data-key="footer">© 2025 Afya360 | Health. Strength. Opportunity.</p>
+  </footer>
+
+  <!-- Background Slideshow -->
+  <script>
+    const hero = document.getElementById('hero');
+    const images = ['images/hiv1.jpg','images/hiv2.jpg','images/hiv3.jpg','images/hiv4.jpg'];
+    let i = 0;
+    function changeBackground() {
+      hero.style.backgroundImage = `url(${images[i]})`;
+      i = (i + 1) % images.length;
+    }
+    changeBackground();
+    setInterval(changeBackground, 5000);
+
+    async function changeLanguage(lang) {
+      try {
+        const response = await fetch(`lang/${lang}.json`);
+        const translations = await response.json();
+        document.querySelectorAll("[data-key]").forEach(el => {
+          const key = el.getAttribute("data-key");
+          if (translations[key]) {
+            el.innerHTML = translations[key];
+          }
+        });
+      } catch (error) {
+        console.error("Translation error:", error);
+      }
+    }
+    changeLanguage('en');
+  </script>
+</body>
+</html>

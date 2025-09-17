@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afya360 - About Us</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #8B0000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+    header h1 { color: #fff; font-size: 1.8rem; }
+    nav a {
+      color: #fff;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    /* Page Sections */
+    section {
+      padding: 2rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #8B0000;
+      margin-bottom: 1rem;
+      font-size: 2rem;
+    }
+    p {
+      margin-bottom: 1rem;
+    }
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    li { margin-bottom: 0.5rem; }
+
+    /* Team Section */
+    .team {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+    .team-member {
+      flex: 1 1 220px;
+      text-align: center;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      background: #fff;
+      transition: transform 0.3s;
+    }
+    .team-member:hover { transform: translateY(-5px); }
+    .team-member img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .team-member h3 {
+      color: #8B0000;
+      margin: 0.5rem 0;
+    }
+    .team-member p {
+      padding: 0 1rem 1rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #8B0000;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    .mission-vision {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1rem;
+  }
+
+  .mission-vision .card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-top: 5px solid #8B0000;
+  }
+
+  .mission-vision h2 {
+    color: #8B0000;
+    margin-bottom: 1rem;
+  }
+
+  .mission-vision p {
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .problem-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: #f9f9f9;
+}
+
+.problem-card {
+  background: #fff;
+  border-radius: 12px;
+  max-width: 900px;
+  padding: 2rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  border-top: 6px solid #8B0000;
+}
+
+.problem-card h2 {
+  color: #8B0000;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.problem-card p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+.who-we-are {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: #f9f9f9;
+}
+
+.who-card {
+  background: #fff;
+  border-radius: 12px;
+  max-width: 900px;
+  padding: 2rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid #8B0000;
+}
+
+.who-card h2 {
+  color: #8B0000;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.who-card p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  text-align: justify;
+}
+.about-us {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: #f9f9f9;
+}
+
+.about-card {
+  background: #fff;
+  border-radius: 12px;
+  max-width: 950px;
+  padding: 2rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  border-top: 6px solid #8B0000;
+}
+
+.about-card h2 {
+  color: #8B0000;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.about-card p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+
+
+
+    /* Reduce whitespace between sections */
+    section + section { padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+  <h1 data-key="siteName">Afya360</h1>
+  <nav>
+    <a data-key="home" href="index.html">Home</a>
+    <a data-key="about" href="about.html">About Us</a>
+    <a data-key="health" href="health.html">Health</a>
+    <a data-key="mental" href="mental-health.html">Mental Health</a>
+    <a data-key="empowerment" href="empowerment.html">Empowerment</a>
+    <a data-key="counselling" href="counselling.html">Counselling</a>
+    <a data-key="community" href="community.html">Community</a>
+    <a data-key="contact" href="contact.html">Contact Us</a>
+  </nav>
+
+  <select id="language-select">
+    <option value="en">English</option>
+    <option value="sw">Kiswahili</option>
+    <option value="kikuyu">Kikuyu</option>
+    <option value="kisii">Kisii</option>
+    <option value="kamba">Kamba</option>
+    <option value="luhya">Luhya</option>
+    <option value="kalenjin">Kalenjin</option>
+    <option value="meru">Meru</option>
+    <option value="mijikenda">Mijikenda</option>
+    <option value="luo">Luo</option>
+  </select>
+</header>
+
+  <!-- About Us Intro -->
+<section class="about-us">
+  <div class="about-card">
+    <h2>About Afya360</h2>
+    <p>
+      <strong>Afya360</strong> is a digital-first health platform built to break barriers in 
+      healthcare access. We combine innovation, community-driven design, and accessible 
+      technology to bring health, mental well-being, and economic empowerment opportunities 
+      closer to everyone — regardless of their location, device, or background.
+    </p>
+    <p>
+      Our platform offers trusted HIV education, confidential mental health support, and 
+      economic empowerment programs for youth and vulnerable communities. From 
+      <strong>USSD codes</strong> that work on basic phones to <strong>digital resources</strong> 
+      for connected users, we ensure nobody is left behind.
+    </p>
+    <p>
+      By partnering with health workers, grassroots organizations, and innovators, 
+      Afya360 is more than just a platform — it’s a movement to transform health access, 
+      reduce stigma, and uplift communities across Kenya.
+    </p>
+  </div>
+</section>
+
+
+ <!-- Mission & Vision -->
+<section class="mission-vision">
+  <div class="card">
+    <h2>Mission</h2>
+    <p>We exist to make health, mental well-being, and economic opportunity accessible to everyone — regardless of the phone they use or the stigma they face.</p>
+  </div>
+  <div class="card">
+    <h2>Vision</h2>
+    <p>A future where no one is excluded from care, support, or opportunity — where dignity, resilience, and independence are within everyone’s reach.</p>
+  </div>
+</section>
+
+  <!-- Problem We Solve Section -->
+<section class="problem-section">
+  <div class="problem-card">
+    <h2>The Problem We Solve</h2>
+    <p>
+      Across Kenya, access to reliable health information and services remains unequal. 
+      Urban areas have 56% internet penetration, while rural regions lag at just 25%. 
+      Although 80% of youth own mobile phones, only 58% regularly use the internet — 
+      leaving millions without digital health resources.
+    </p>
+    <p>
+      This digital divide affects HIV prevention and care, with <strong>42% of new HIV infections 
+      occurring among youth aged 15–24</strong>. Many young people in rural and marginalized 
+      communities face additional barriers like high data costs, stigma, and limited 
+      access to mental health or counseling services.
+    </p>
+    <p>
+      Afya360 bridges this gap with a <strong>hybrid health platform</strong> offering 
+      online resources, remote counseling, and a USSD-based solution for non-smartphone users. 
+      We ensure equitable access to HIV education, mental health support, and medical services, 
+      empowering youth with knowledge and tools for a healthier future.
+    </p>
+  </div>
+</section>
+
+  <!-- Who We Are -->
+<section class="who-we-are">
+  <div class="who-card">
+    <h2>Who We Are</h2>
+    <p>
+      We are <strong>Afya360</strong> — a collective of innovators, health advocates, 
+      and community allies. Our mission is to co-create solutions that are 
+      practical, inclusive, and empowering. By working <em>with</em> communities 
+      rather than just <em>for</em> them, we ensure every person has a voice 
+      in shaping their own health journey.
+    </p>
+  </div>
+</section>
+
+  <!-- Team Section -->
+<section>
+  <h2>Meet Our Team</h2>
+  <div class="team">
+    <div class="team-member">
+      <img src="Team/sarahJoshua.jpg" alt="Sarah Joshua">
+      <h3>Sarah Joshua</h3>
+      <p class="role">Software Developer</p>
+    </div>
+    <div class="team-member">
+      <img src="Team/rosa chepkorir.jpg" alt="Rosa Chepkorir">
+      <h3>Rosa Chepkorir</h3>
+      <p class="role">Software Developer</p>
+    </div>
+    <div class="team-member">
+      <img src="Team/Doris Mukami.jpg" alt="Doris Mukami">
+      <h3>Doris Mukami</h3>
+      <p class="role"> Researcher</p>
+    </div>
+    <div class="team-member">
+      <img src="Team/catherine Kabiru.jpg" alt="Catherine Kabiru">
+      <h3>Catherine Kabiru</h3>
+      <p class="role">Researcher</p>
+    </div>
+    <div class="team-member">
+      <img src="Team/Jennifer Mali.jpg" alt="Jennifer Mali">
+      <h3>Jennifer Mali</h3>
+      <p class="role">Graphic Designer</p>
+    </div>
+    <div class="team-member">
+      <img src="Team/Meghan silau.jpg" alt="Meghan Silau">
+      <h3>Meghan Silau</h3>
+      <p class="role">Data Analyst</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .team {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    text-align: center;
+    margin-top: 2rem;
+  }
+
+  .team-member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #8B0000;
+  }
+
+  .team-member h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .role {
+    font-size: 1rem;
+    color: #555;
+    font-style: italic;
+  }
+</style>
+
+
+<style>
+  section {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #8B0000; /* Dark red */
+  }
+
+  .team {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 per row */
+    gap: 2rem; /* space between cards */
+    max-width: 1000px;
+    margin: 0 auto; /* center the grid */
+  }
+
+  .team-member {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+
+  .team-member:hover {
+    transform: translateY(-5px);
+  }
+
+  .team-member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #8B0000;
+  }
+
+  .team-member h3 {
+    font-size: 1.2rem;
+    color: #333;
+  }
+</style>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Afya360 | Health. Strength. Opportunity.</p>
+  </footer>
+
+  <!-- Language Translation Script -->
+   <script>
+async function changeLanguage(lang) {
+  try {
+    const response = await fetch(`lang/${lang}.json`);
+    if (!response.ok) throw new Error(`Cannot load language file: ${lang}`);
+    const translations = await response.json();
+
+    document.querySelectorAll("[data-key]").forEach(el => {
+      const key = el.getAttribute("data-key");
+      if (translations[key]) el.textContent = translations[key];
+    });
+  } catch (err) {
+    console.error("Translation error:", err);
+  }
+}
+
+// Default language
+changeLanguage("en");
+
+// Dropdown change event
+document.getElementById("language-select")?.addEventListener("change", e => {
+  changeLanguage(e.target.value);
+});
+</script>
+</body>
+</html>

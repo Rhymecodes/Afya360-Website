@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Marketplace</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background: #f9f9f9;
+    }
+    h2 {
+      color: #8B0000;
+      margin-bottom: 1rem;
+    }
+    /* Card Layout */
+    .marketplace {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 0.8rem;
+    }
+    .card h3 {
+      margin: 0.5rem 0;
+      color: #333;
+    }
+    .card p {
+      margin: 0.3rem 0;
+      font-size: 0.9rem;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      color: #8B0000;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+    .card a:hover {
+      text-decoration: underline;
+    }
+    /* Form Styling */
+    form {
+      margin-top: 2rem;
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin: 0.5rem 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    form button {
+      background: #8B0000;
+      color: #fff;
+      border: none;
+      padding: 0.7rem 1.2rem;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #a30000;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 style="text-align:center">🤗Community Marketplace</h2>
+  <p style="text-align:center; max-width:700px; margin: 0 auto 20px; font-size:1.1rem; line-height:1.6;">
+    Welcome to the <strong>Afya360 Community Marketplace</strong> – a space where ideas turn into opportunities!  
+    Here, members of our community can showcase their products, services, and businesses.  
+    Whether you’re looking to <em>sell, buy, or connect</em>, this is the perfect place to support one another, 
+    grow together, and discover amazing opportunities right within your community.  
+  </p>
+  <!-- Business Listings -->
+  <div class="marketplace" id="marketplace-list">
+    <!-- Example card -->
+    <div class="card">
+      <img src="images/tailor.jpg" alt="Business Image">
+      <h3>Mary’s Tailoring</h3>
+      <p>Custom-made clothes for all occasions.</p>
+      <p><strong>Contact:</strong> 0722 123 456</p>
+      <p><strong>Location:</strong> Nairobi County</p>
+      <a href="#" target="_blank">Visit Online Store</a>
+    </div>
+
+     <div class="card">
+      <img src="images/hairdresser.jpg" alt="Business Image">
+      <h3>Kate's Hair Salon</h3>
+      <p>Professional latest hair styling services.</p>
+      <p><strong>Contact:</strong> 0722 123 456</p>
+      <p><strong>Location:</strong> Wajir County</p>
+      <a href="#" target="_blank">Visit Online Store</a>
+     </div>
+
+     <div class="card">
+      <img src="images/barber.jpg" alt="Business Image">
+      <h3>John’s Kinyozi</h3>
+      <p>Professional haircuts and grooming services.</p>
+      <p><strong>Contact:</strong> 0722 987 654</p>
+      <p><strong>Location:</strong> Lamu County</p>
+      <a href="#" target="_blank">Visit Online Store</a>
+      </div>
+    </div>
+  <!-- Add Business Form -->
+  <form id="businessForm">
+    <h3>Add Your Business</h3>
+    <input type="text" id="bizName" placeholder="Business Name" required>
+    <textarea id="bizDesc" placeholder="Business Description" required></textarea>
+    <input type="text" id="bizContact" placeholder="Contact Info" required>
+    <input type="text" id="location" placeholder="Location (County)" required>
+    <input type="url" id="bizLink" placeholder="Business Link (optional)">
+    <input type="file" id="bizPhoto" accept="image/*">
+    <button type="submit">Add Business</button>
+  </form>
+
+  <script>
+    const businessForm = document.getElementById("businessForm");
+    const marketplaceList = document.getElementById("marketplace-list");
+
+    businessForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("bizName").value;
+      const desc = document.getElementById("bizDesc").value;
+      const contact = document.getElementById("bizContact").value;
+      const location = document.getElementById("location").value;
+      const link = document.getElementById("bizLink").value;
+      const photoInput = document.getElementById("bizPhoto").files[0];
+
+      const reader = new FileReader();
+      reader.onload = function(event) {
+        const card = document.createElement("div");
+        card.classList.add("card");
+
+        card.innerHTML = `
+          <img src="${event.target.result}" alt="${name}">
+          <h3>${name}</h3>
+          <p>${desc}</p>
+          <p><strong>Contact:</strong> ${contact}</p>
+          ${link ? `<a href="${link}" target="_blank">Visit Online Store</a>` : ""}
+        `;
+
+        marketplaceList.appendChild(card);
+      };
+
+      if (photoInput) {
+        reader.readAsDataURL(photoInput);
+      } else {
+        // If no photo uploaded, use placeholder
+        const card = document.createElement("div");
+        card.classList.add("card");
+
+        card.innerHTML = `
+          <img src="https://via.placeholder.com/280x180" alt="${name}">
+          <h3>${name}</h3>
+          <p>${desc}</p>
+          <p><strong>Contact:</strong> ${contact}</p>
+          ${link ? `<a href="${link}" target="_blank">Visit Online Store</a>` : ""}
+        `;
+
+        marketplaceList.appendChild(card);
+      }
+
+      businessForm.reset();
+    });
+  </script>
+
+</body>
+</html>
